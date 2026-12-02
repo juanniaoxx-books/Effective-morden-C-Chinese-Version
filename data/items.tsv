@@ -1,0 +1,98 @@
+book	num	chapter	zh	en	src
+ec	1	1	视 C++ 为一个语言联邦	View C++ as a federation of languages.	items/ec-01.md
+ec	2	1	尽量以 const、enum、inline 替换 #define	Prefer consts, enums, and inlines to #defines.	items/ec-02.md
+ec	3	1	尽可能使用 const	Use const whenever possible.	items/ec-03.md
+ec	4	1	确定对象被使用前已先被初始化	Make sure that objects are initialized before they're used.	items/ec-04.md
+ec	5	2	了解 C++ 默默编写并调用哪些函数	Know what functions C++ silently writes and calls.	items/ec-05.md
+ec	6	2	若不想使用编译器自动生成的函数，就该明确拒绝	Explicitly disallow the use of compiler-generated functions you do not want.	items/ec-06.md
+ec	7	2	为多态基类声明 virtual 析构函数	Declare destructors virtual in polymorphic base classes.	items/ec-07.md
+ec	8	2	别让异常逃离析构函数	Prevent exceptions from leaving destructors.	items/ec-08.md
+ec	9	2	绝不在构造和析构过程中调用 virtual 函数	Never call virtual functions during construction or destruction.	items/ec-09.md
+ec	10	2	令 operator= 返回一个 reference to *this	Have assignment operators return a reference to *this.	items/ec-10.md
+ec	11	2	在 operator= 中处理“自我赋值”	Handle assignment to self in operator=.	items/ec-11.md
+ec	12	2	复制对象时勿忘其每一个成分	Copy all parts of an object.	items/ec-12.md
+ec	13	3	以对象管理资源	Use objects to manage resources.	items/ec-13.md
+ec	14	3	在资源管理类中小心 copying 行为	Think carefully about copying behavior in resource-managing classes.	items/ec-14.md
+ec	15	3	在资源管理类中提供对原始资源的访问	Provide access to raw resources in resource-managing classes.	items/ec-15.md
+ec	16	3	成对使用 new 和 delete 时要采取相同形式	Use the same form in corresponding uses of new and delete.	items/ec-16.md
+ec	17	3	以独立语句将 newed 对象置入智能指针	Store newed objects in smart pointers in standalone statements.	items/ec-17.md
+ec	18	4	让接口容易被正确使用，不易被误用	Make interfaces easy to use correctly and hard to use incorrectly.	items/ec-18.md
+ec	19	4	设计 class 犹如设计 type	Treat class design as type design.	items/ec-19.md
+ec	20	4	宁以 pass-by-reference-to-const 替换 pass-by-value	Prefer pass-by-reference-to-const to pass-by-value.	items/ec-20.md
+ec	21	4	必须返回对象时，别妄想返回其 reference	Don't try to return a reference when you must return an object.	items/ec-21.md
+ec	22	4	将成员变量声明为 private	Declare data members private.	items/ec-22.md
+ec	23	4	宁以 non-member、non-friend 替换 member 函数	Prefer non-member non-friend functions to member functions.	items/ec-23.md
+ec	24	4	若所有参数皆需类型转换，请为此采用 non-member 函数	Declare non-member functions when type conversions should apply to all parameters.	items/ec-24.md
+ec	25	4	考虑写出一个不抛异常的 swap 函数	Consider support for a non-throwing swap.	items/ec-25.md
+ec	26	5	尽可能延后变量定义式的出现时间	Postpone variable definitions as long as possible.	items/ec-26.md
+ec	27	5	尽量少做转型动作	Minimize casting.	items/ec-27.md
+ec	28	5	避免返回 handles 指向对象内部成分	Avoid returning “handles” to object internals.	items/ec-28.md
+ec	29	5	为“异常安全”而努力是值得的	Strive for exception-safe code.	items/ec-29.md
+ec	30	5	透彻了解 inlining 的里里外外	Understand the ins and outs of inlining.	items/ec-30.md
+ec	31	5	将文件间的编译依存关系降至最低	Minimize compilation dependencies between files.	items/ec-31.md
+ec	32	6	确定你的 public 继承塑模出 is-a 关系	Make sure public inheritance models “is-a.”	items/ec-32.md
+ec	33	6	避免遮掩继承而来的名称	Avoid hiding inherited names.	items/ec-33.md
+ec	34	6	区分接口继承和实现继承	Differentiate between inheritance of interface and inheritance of implementation.	items/ec-34.md
+ec	35	6	考虑 virtual 函数以外的其他选择	Consider alternatives to virtual functions.	items/ec-35.md
+ec	36	6	绝不重新定义继承而来的 non-virtual 函数	Never redefine an inherited non-virtual function.	items/ec-36.md
+ec	37	6	绝不重新定义继承而来的缺省参数值	Never redefine a function's inherited default parameter value.	items/ec-37.md
+ec	38	6	通过复合塑模出 has-a 或“根据某物实现出”	Model “has-a” or “is-implemented-in-terms-of” through composition.	items/ec-38.md
+ec	39	6	明智而审慎地使用 private 继承	Use private inheritance judiciously.	items/ec-39.md
+ec	40	6	明智而审慎地使用多重继承	Use multiple inheritance judiciously.	items/ec-40.md
+ec	41	7	了解隐式接口和编译期多态	Understand implicit interfaces and compile-time polymorphism.	items/ec-41.md
+ec	42	7	了解 typename 的双重意义	Understand the two meanings of typename.	items/ec-42.md
+ec	43	7	学习处理模板化基类内的名称	Know how to access names in templatized base classes.	items/ec-43.md
+ec	44	7	将与参数无关的代码抽离 templates	Factor parameter-independent code out of templates.	items/ec-44.md
+ec	45	7	运用成员函数模板接受所有兼容类型	Use member function templates to accept “all compatible types.”	items/ec-45.md
+ec	46	7	需要类型转换时请为模板定义非成员函数	Define non-member functions inside templates when type conversions are desired.	items/ec-46.md
+ec	47	7	请使用 traits classes 表现类型信息	Use traits classes for information about types.	items/ec-47.md
+ec	48	7	认识 template 元编程	Be aware of template metaprogramming.	items/ec-48.md
+ec	49	8	了解 new-handler 的行为	Understand the behavior of the new-handler.	items/ec-49.md
+ec	50	8	了解 new 和 delete 的合理替换时机	Understand when it makes sense to replace new and delete.	items/ec-50.md
+ec	51	8	编写 new 和 delete 时需固守常规	Adhere to convention when writing new and delete.	items/ec-51.md
+ec	52	8	写了 placement new 也要写 placement delete	Write placement delete if you write placement new.	items/ec-52.md
+ec	53	9	不要轻忽编译器的警告	Pay attention to compiler warnings.	items/ec-53.md
+ec	54	9	让自己熟悉包括 TR1 在内的标准程序库	Familiarize yourself with the standard library, including TR1.	items/ec-54.md
+ec	55	9	让自己熟悉 Boost	Familiarize yourself with Boost.	items/ec-55.md
+emc	1	1	理解模板类型推导	Understand template type deduction.	items/emc-01.md
+emc	2	1	理解 auto 类型推导	Understand auto type deduction.	items/emc-02.md
+emc	3	1	理解 decltype	Understand decltype.	items/emc-03.md
+emc	4	1	掌握查看推导类型的方法	Know how to view deduced types.	items/emc-04.md
+emc	5	2	优先选用 auto，而非显式类型声明	Prefer auto to explicit type declarations.	items/emc-05.md
+emc	6	2	当 auto 推导出非预期类型时，使用显式类型初始化的惯用法	Use the explicitly typed initializer idiom when auto deduces undesired types.	items/emc-06.md
+emc	7	3	创建对象时区分 () 与 {}	Distinguish between () and {} when creating objects.	items/emc-07.md
+emc	8	3	优先选用 nullptr，而非 0 和 NULL	Prefer nullptr to 0 and NULL.	items/emc-08.md
+emc	9	3	优先选用别名声明，而非 typedef	Prefer alias declarations to typedefs.	items/emc-09.md
+emc	10	3	优先选用限定作用域的枚举，而非未限定作用域的枚举	Prefer scoped enums to unscoped enums.	items/emc-10.md
+emc	11	3	优先选用删除函数，而非 private 未定义函数	Prefer deleted functions to private undefined ones.	items/emc-11.md
+emc	12	3	为要覆盖的函数声明 override	Declare overriding functions override.	items/emc-12.md
+emc	13	3	优先选用 const_iterator，而非 iterator	Prefer const_iterators to iterators.	items/emc-13.md
+emc	14	3	若函数不抛异常，就声明为 noexcept	Declare functions noexcept if they won't emit exceptions.	items/emc-14.md
+emc	15	3	尽可能使用 constexpr	Use constexpr whenever possible.	items/emc-15.md
+emc	16	3	让 const 成员函数线程安全	Make const member functions thread safe.	items/emc-16.md
+emc	17	3	理解特殊成员函数的生成规则	Understand special member function generation.	items/emc-17.md
+emc	18	4	使用 std::unique_ptr 管理独占所有权的资源	Use std::unique_ptr for exclusive-ownership resource management.	items/emc-18.md
+emc	19	4	使用 std::shared_ptr 管理共享所有权的资源	Use std::shared_ptr for shared-ownership resource management.	items/emc-19.md
+emc	20	4	对于类似 std::shared_ptr 且可能悬空的指针，使用 std::weak_ptr	Use std::weak_ptr for std::shared_ptr-like pointers that can dangle.	items/emc-20.md
+emc	21	4	优先选用 std::make_unique 和 std::make_shared，而非直接使用 new	Prefer std::make_unique and std::make_shared to direct use of new.	items/emc-21.md
+emc	22	4	使用 Pimpl 惯用法时，在实现文件中定义特殊成员函数	When using the Pimpl Idiom, define special member functions in the implementation file.	items/emc-22.md
+emc	23	5	理解 std::move 与 std::forward	Understand std::move and std::forward.	items/emc-23.md
+emc	24	5	区分万能引用与右值引用	Distinguish universal references from rvalue references.	items/emc-24.md
+emc	25	5	对右值引用使用 std::move，对万能引用使用 std::forward	Use std::move on rvalue references, std::forward on universal references.	items/emc-25.md
+emc	26	5	避免对万能引用进行重载	Avoid overloading on universal references.	items/emc-26.md
+emc	27	5	熟悉对万能引用重载的替代方案	Familiarize yourself with alternatives to overloading on universal references.	items/emc-27.md
+emc	28	5	理解引用折叠	Understand reference collapsing.	items/emc-28.md
+emc	29	5	假定移动操作不存在、不便宜且未被使用	Assume that move operations are not present, not cheap, and not used.	items/emc-29.md
+emc	30	5	熟悉完美转发的失败情形	Familiarize yourself with perfect forwarding failure cases.	items/emc-30.md
+emc	31	6	避免使用默认捕获模式	Avoid default capture modes.	items/emc-31.md
+emc	32	6	使用初始化捕获将对象移入闭包	Use init capture to move objects into closures.	items/emc-32.md
+emc	33	6	对 auto&& 形参使用 decltype 以实施 std::forward	Use decltype on auto&& parameters to std::forward them.	items/emc-33.md
+emc	34	6	优先选用 lambda，而非 std::bind	Prefer lambdas to std::bind.	items/emc-34.md
+emc	35	7	优先选用基于任务的编程，而非基于线程的编程	Prefer task-based programming to thread-based.	items/emc-35.md
+emc	36	7	若异步执行是必需的，请指定 std::launch::async	Specify std::launch::async if asynchronicity is essential.	items/emc-36.md
+emc	37	7	使 std::thread 在所有路径上不可 join	Make std::threads unjoinable on all paths.	items/emc-37.md
+emc	38	7	注意不同线程句柄的析构行为	Be aware of varying thread handle destructor behavior.	items/emc-38.md
+emc	39	7	考虑用 void future 实现一次性事件通信	Consider void futures for one-shot event communication.	items/emc-39.md
+emc	40	7	对并发使用 std::atomic，对特殊内存使用 volatile	Use std::atomic for concurrency, volatile for special memory.	items/emc-40.md
+emc	41	8	对于可拷贝、移动成本低且总是被拷贝的形参，考虑按值传递	Consider pass by value for copyable parameters that are cheap to move and always copied.	items/emc-41.md
+emc	42	8	考虑使用原位构造而非插入	Consider emplacement instead of insertion.	items/emc-42.md

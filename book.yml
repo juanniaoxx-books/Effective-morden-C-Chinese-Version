@@ -1,0 +1,47 @@
+site:
+  title: "Effective C++ 双卷中文译注"
+  en_title: "Effective C++ & Effective Modern C++"
+  description: "Scott Meyers 两本 Effective C++ 著作的中文译注：55 + 42 个条款，分两卷呈现。"
+  author: "Scott Meyers"
+  copyright: "译文仅供学习交流 · 原书版权归 Scott Meyers 与 Addison-Wesley 所有"
+  site_url: "https://example.github.io/effective-cpp-zh/"
+  repo: ""
+
+volumes:
+  - id: ec
+    no: 卷一
+    zh: Effective C++
+    subtitle: 改善程序与设计的 55 个具体做法
+    en: "Effective C++: 55 Specific Ways to Improve Your Programs and Designs"
+    edition: 第 3 版
+    publisher: Addison-Wesley, 2005
+    color: "#2f5d8a"
+    start: 1
+  - id: emc
+    no: 卷二
+    zh: Effective Modern C++
+    subtitle: 改善 C++11 与 C++14 程序的 42 个具体做法
+    en: "Effective Modern C++: 42 Specific Ways to Improve Your Use of C++11 and C++14"
+    edition: 第 1 版
+    publisher: O'Reilly, 2014
+    color: "#8a5a2f"
+    start: 1
+
+chapters:
+  - {book: ec, num: 1, zh: "让自己习惯 C++", en: "Accustoming Yourself to C++"}
+  - {book: ec, num: 2, zh: "构造、析构与赋值运算", en: "Constructors, Destructors, and Assignment Operators"}
+  - {book: ec, num: 3, zh: "资源管理", en: "Resource Management"}
+  - {book: ec, num: 4, zh: "设计与声明", en: "Designs and Declarations"}
+  - {book: ec, num: 5, zh: "实现", en: "Implementations"}
+  - {book: ec, num: 6, zh: "继承与面向对象设计", en: "Inheritance and Object-Oriented Design"}
+  - {book: ec, num: 7, zh: "模板与泛型编程", en: "Templates and Generic Programming"}
+  - {book: ec, num: 8, zh: "定制 new 与 delete", en: "Customizing new and delete"}
+  - {book: ec, num: 9, zh: "杂项", en: "Miscellany"}
+  - {book: emc, num: 1, zh: "类型推导", en: "Deducing Types"}
+  - {book: emc, num: 2, zh: "auto", en: "auto"}
+  - {book: emc, num: 3, zh: "转向现代 C++", en: "Moving to Modern C++"}
+  - {book: emc, num: 4, zh: "智能指针", en: "Smart Pointers"}
+  - {book: emc, num: 5, zh: "右值引用、移动语义与完美转发", en: "Rvalue References, Move Semantics, and Perfect Forwarding"}
+  - {book: emc, num: 6, zh: "Lambda 表达式", en: "Lambda Expressions"}
+  - {book: emc, num: 7, zh: "并发 API", en: "The Concurrency API"}
+  - {book: emc, num: 8, zh: "微调", en: "Tweaks"}

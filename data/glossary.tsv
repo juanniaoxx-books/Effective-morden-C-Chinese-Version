@@ -1,0 +1,268 @@
+en	zh	note	vol
+item	条款	书中编号单元，如 Item 1；正文统一称“条款 1”。	both
+Effective C++	《Effective C++》	书名保留英文。	ec
+Effective Modern C++	《Effective Modern C++》	书名保留英文。	emc
+federation of languages	语言联邦	C++ 由 C、面向对象 C++、模板 C++、STL 四个子语言组成。	ec
+preprocessor	预处理器		ec
+macro	宏		both
+inline function	内联函数		both
+translation unit	翻译单元		both
+linkage	链接		both
+declaration	声明		both
+definition	定义		both
+const	const	关键字保留原文。	both
+const member function	const 成员函数		both
+bitwise constness	比特位 constness	也译“物理 constness”。	ec
+logical constness	逻辑 constness		ec
+mutable	mutable	关键字保留原文。	ec
+const_iterator	const_iterator		both
+static_cast	static_cast		both
+const_cast	const_cast		both
+dynamic_cast	dynamic_cast		both
+reinterpret_cast	reinterpret_cast		both
+constructor	构造函数		both
+default constructor	默认构造函数		both
+copy constructor	拷贝构造函数		both
+copy assignment operator	拷贝赋值运算符		both
+destructor	析构函数		both
+virtual destructor	虚析构函数		ec
+pure virtual function	纯虚函数		ec
+special member function	特殊成员函数		emc
+implicitly generated	隐式生成		emc
+defaulted	默认化		emc
+deleted function	删除函数		emc
+deleted	删除		emc
+rule of three	三法则		ec
+rule of five	五法则		emc
+resource	资源		both
+resource management	资源管理		both
+RAII	RAII（资源获取即初始化）	Resource Acquisition Is Initialization。	both
+smart pointer	智能指针		both
+reference counting	引用计数		both
+shared ownership	共享所有权		emc
+exclusive ownership	独占所有权		emc
+ownership	所有权		emc
+deleter	删除器		emc
+control block	控制块		emc
+dangling pointer	悬空指针		emc
+reference cycle	循环引用		emc
+std::unique_ptr	std::unique_ptr		emc
+std::shared_ptr	std::shared_ptr		emc
+std::weak_ptr	std::weak_ptr		emc
+std::make_unique	std::make_unique		emc
+std::make_shared	std::make_shared		emc
+Pimpl Idiom	Pimpl 惯用法	Pointer to implementation，指针指向实现。	emc
+exception	异常		both
+exception safety	异常安全性		ec
+exception-safe	异常安全的		ec
+strong exception safety guarantee	强异常安全保证		ec
+basic exception safety guarantee	基本异常安全保证		ec
+nothrow guarantee	不抛异常保证		ec
+stack unwinding	栈展开		ec
+new-handler	new-handler（new 处理函数）		ec
+placement new	placement new（定位 new）		ec
+placement delete	placement delete（定位 delete）		ec
+operator new	operator new		ec
+operator delete	operator delete		ec
+interface	接口		both
+implementation	实现		both
+class	类		both
+type	类型		both
+data member	数据成员		both
+member function	成员函数		both
+non-member function	非成员函数		both
+friend function	友元函数		ec
+pass-by-value	按值传递（pass-by-value）		both
+pass-by-reference	按引用传递（pass-by-reference）		both
+pass-by-reference-to-const	按 const 引用传递（pass-by-reference-to-const）		ec
+handle	句柄（handle）		ec
+shallow copy	浅拷贝		ec
+deep copy	深拷贝		ec
+slicing	对象切片（slicing）		ec
+name hiding	名称遮掩		ec
+overload	重载		both
+override	覆盖		both
+overriding	覆盖		both
+overload resolution	重载决议		both
+implicit conversion	隐式转换		both
+explicit	explicit	关键字保留原文。	both
+type conversion	类型转换		both
+inheritance	继承		ec
+public inheritance	公有继承		ec
+private inheritance	私有继承		ec
+protected inheritance	保护继承		ec
+multiple inheritance	多重继承		ec
+composition	组合（composition）		ec
+is-a	is-a		ec
+has-a	has-a		ec
+is-implemented-in-terms-of	根据某物实现出（is-implemented-in-terms-of）		ec
+polymorphism	多态		both
+compile-time polymorphism	编译期多态		ec
+dynamic binding	动态绑定		ec
+virtual function	虚函数		both
+default parameter	缺省参数	书中沿用“缺省参数”。	ec
+template	模板		both
+template metaprogramming	模板元编程（TMP）		both
+TMP	TMP	模板元编程。	ec
+instantiation	实例化		both
+explicit instantiation	显式实例化		ec
+implicit instantiation	隐式实例化		ec
+specialization	特化		both
+partial specialization	偏特化		both
+primary template	主模板		both
+type parameter	类型形参		both
+non-type parameter	非类型形参		both
+template argument deduction	模板实参推导		both
+type deduction	类型推导		both
+deduced type	推导类型		both
+universal reference	万能引用	书中术语，指 T&& 形式的转发引用。	emc
+rvalue reference	右值引用		emc
+lvalue reference	左值引用		emc
+lvalue	左值		emc
+rvalue	右值		emc
+reference collapsing	引用折叠		emc
+move semantics	移动语义		emc
+move constructor	移动构造函数		emc
+move assignment operator	移动赋值运算符		emc
+perfect forwarding	完美转发		emc
+forwarding	转发		emc
+std::move	std::move		emc
+std::forward	std::forward		emc
+auto	auto	关键字保留原文。	emc
+decltype	decltype		emc
+decltype(auto)	decltype(auto)		emc
+braced initialization	花括号初始化		emc
+initializer_list	std::initializer_list		emc
+narrowing conversion	窄化转换		emc
+nullptr	nullptr		emc
+NULL	NULL		emc
+alias declaration	别名声明		emc
+typedef	typedef		emc
+scoped enum	限定作用域的枚举		emc
+unscoped enum	未限定作用域的枚举		emc
+enum class	enum class		emc
+underlying type	底层类型		emc
+constexpr	constexpr		emc
+noexcept	noexcept		emc
+exception specification	异常规范		emc
+thread safety	线程安全		emc
+data race	数据竞争		emc
+race condition	竞态条件		emc
+mutex	互斥量		emc
+atomic	原子（atomic）		emc
+std::atomic	std::atomic		emc
+volatile	volatile		emc
+memory order	内存序		emc
+thread	线程		emc
+task	任务		emc
+task-based programming	基于任务的编程		emc
+thread-based programming	基于线程的编程		emc
+std::thread	std::thread		emc
+std::async	std::async		emc
+std::launch::async	std::launch::async		emc
+std::future	std::future		emc
+std::shared_future	std::shared_future		emc
+std::promise	std::promise		emc
+std::packaged_task	std::packaged_task		emc
+joinable	可 join		emc
+detach	分离		emc
+hardware concurrency	硬件并发数		emc
+lambda expression	lambda 表达式		emc
+lambda	lambda		emc
+closure	闭包		emc
+capture	捕获		emc
+default capture	默认捕获		emc
+init capture	初始化捕获		emc
+capture list	捕获列表		emc
+std::bind	std::bind		emc
+functor	仿函数		both
+predicate	谓词		both
+iterator	迭代器		both
+container	容器		both
+algorithm	算法		both
+allocator	分配器		both
+STL	STL	标准模板库。	both
+TR1	TR1	Technical Report 1。	ec
+Boost	Boost		ec
+compiler warning	编译器警告		ec
+undefined behavior	未定义行为		both
+implementation-defined behavior	实现定义行为		both
+copy elision	拷贝消除		emc
+return value optimization	返回值优化（RVO）		emc
+emplacement	原位构造		emc
+insertion	插入		emc
+emplace_back	emplace_back		emc
+push_back	push_back		emc
+traits class	traits class（特征类）		ec
+type trait	类型特征（type trait）		both
+metafunction	元函数		ec
+SFINAE	SFINAE	替换失败并非错误。	both
+CRTP	CRTP	奇异递归模板模式。	ec
+EBO	EBO	空基类优化。	ec
+empty base optimization	空基类优化（EBO）		ec
+ABI	ABI	应用二进制接口。	ec
+API	API	应用编程接口。	both
+reference	引用		both
+pointer	指针		both
+array	数组		both
+decay	退化（decay）	数组/函数到指针的转换。	emc
+overload set	重载集合		both
+access specifier	访问说明符		both
+encapsulation	封装		ec
+invariant	不变式		both
+precondition	前置条件		both
+postcondition	后置条件		both
+thread-local	线程局部		emc
+once_flag	once_flag		emc
+call_once	call_once		emc
+condition variable	条件变量		emc
+one-shot event	一次性事件		emc
+producer-consumer	生产者—消费者		emc
+raw pointer	裸指针	也作「原始指针」；本书统一用「裸指针」。	ec
+raw resource	原始资源		ec
+member initialization list	成员初始化列表		ec
+factory function	工厂函数		both
+handle class	句柄类		ec
+interface class	接口类		ec
+compilation dependency	编译依存关系		both
+forward declaration	前向声明		ec
+precompiled header	预编译头文件		ec
+copy and swap	拷贝并交换（copy and swap）		ec
+singleton pattern	单例模式		ec
+reference qualifier	引用限定符		emc
+type inference	类型推断	与 type deduction（类型推导）区分。	emc
+proxy class	代理类		emc
+callable object	可调用对象		both
+move-only type	只可移动类型		emc
+shared state	共享状态		emc
+spurious wakeup	虚假唤醒		emc
+critical section	临界区		emc
+atomic operation	原子操作		emc
+sequential consistency	顺序一致性		emc
+relaxed atomics	宽松原子操作		emc
+expression templates	表达式模板		ec
+policy-based design	基于策略的设计		ec
+generative programming	生成式编程		ec
+total template specialization	全特化		ec
+alias template	别名模板		emc
+dependent name	依赖名		ec
+non-dependent name	非依赖名		ec
+small string optimization	小字符串优化（SSO）		emc
+node-based container	基于结点的容器		emc
+braced initializer	花括号初始化物		emc
+variadic template	可变参数模板		emc
+bitfield	位域		emc
+constant expression	常量表达式		both
+literal type	字面类型		emc
+perfect forwarding constructor	完美转发构造函数		emc
+bind object	bind 对象		emc
+move capture	移动捕获		emc
+thread handle	线程句柄		emc
+hardware thread	硬件线程		emc
+software thread	软件线程		emc
+over-subscription	超订		emc
+load balancing	负载均衡		emc
+exception-neutral	异常中立的		emc
+wide contract	宽约束		emc
+narrow contract	窄约束		emc
+code bloat	代码膨胀		both
