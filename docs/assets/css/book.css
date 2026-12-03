@@ -2298,3 +2298,70 @@ body {
     transform: translateX(17rem);
   }
 }
+
+/* =====================================================================
+   侧栏与窄屏适配（book kit）
+   ---------------------------------------------------------------------
+   1) 右栏「本页目录」在窗口 < 76.25em（1220px）时自动隐藏。
+      Material 默认要窄到 60em 才收起，平板 / 分屏 / 窄窗口下正文会被
+      压成一条窄列，且没有任何开关能关掉。
+   2) 左栏抽屉的几何必须与宽度同步。Material 以「宽度 = 位移 = 12.1rem」
+      定位抽屉；本项目把左栏加宽到 17rem 后，left / right / transform 若
+      仍按 12.1rem 计算，抽屉就会露出约 98px 盖住正文左缘。
+      同时小屏下 top 归零，抽屉才能从页头下方铺满整屏。
+   3) 收起右栏后，60em–76.25em 区间正文会占满整行，这里补回阅读宽度上限。
+   ===================================================================== */
+/* @@book-sidebar-responsive@@ */
+@media screen and (min-width: 76.25em) {
+  .md-sidebar {
+    top: var(--book-header-h);
+  }
+
+  .md-sidebar--primary {
+    width: 17rem;
+  }
+
+  .md-sidebar--secondary {
+    width: 14.5rem;
+  }
+}
+
+@media screen and (max-width: 76.234375em) {
+  .md-sidebar {
+    top: 0;
+  }
+
+  .md-sidebar--secondary,
+  .md-sidebar--secondary:not([hidden]) {
+    display: none;
+  }
+
+  .md-sidebar--primary {
+    width: 17rem;
+  }
+
+  [dir="ltr"] .md-sidebar--primary {
+    left: -17rem;
+  }
+
+  [dir="rtl"] .md-sidebar--primary {
+    right: -17rem;
+  }
+
+  [data-md-toggle="drawer"]:checked ~ .md-container .md-sidebar--primary {
+    transform: translateX(17rem);
+  }
+
+  [dir="rtl"] [data-md-toggle="drawer"]:checked ~ .md-container .md-sidebar--primary {
+    transform: translateX(-17rem);
+  }
+}
+
+@media screen and (min-width: 60em) and (max-width: 76.234375em) {
+  .md-content__inner {
+    max-width: 48.5rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+/* @@/book-sidebar-responsive@@ */
