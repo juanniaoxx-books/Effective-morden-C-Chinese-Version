@@ -4,8 +4,8 @@ site:
   description: "Scott Meyers 两本 Effective C++ 著作的中文译注：55 + 42 个条款，分两卷呈现。"
   author: "Scott Meyers"
   copyright: "译文仅供学习交流 · 原书版权归 Scott Meyers 与 Addison-Wesley 所有"
-  site_url: "https://juanniaoxx.github.io/Effective-morden-C-Chinese-Version/"
-  repo: https://github.com/juanniaoxx/Effective-morden-C-Chinese-Version
+  site_url: "https://juanniaoxx-books.github.io/Effective-morden-C-Chinese-Version/"
+  repo: https://github.com/juanniaoxx-books/Effective-morden-C-Chinese-Version
 
 volumes:
   - id: ec

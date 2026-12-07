@@ -3,7 +3,7 @@
 # 章节页、目录、术语表、导航由 scripts/build_site.py 生成
 # ---------------------------------------------------------------------------
 site_name: "Effective C++ 双卷中文译注"
-site_url: https://juanniaoxx.github.io/Effective-morden-C-Chinese-Version/
+site_url: https://juanniaoxx-books.github.io/Effective-morden-C-Chinese-Version/
 site_description: "Scott Meyers《Effective C++》与《Effective Modern C++》中文译注，55 + 42 个条款，分两卷呈现。"
 site_author: "Scott Meyers"
 copyright: 译文仅供学习交流 · 原书版权归 Scott Meyers 与 Addison-Wesley 所有
@@ -209,7 +209,7 @@ nav:
 extra:
   generator: false
   homepage: .
-  repo: https://github.com/juanniaoxx/Effective-morden-C-Chinese-Version
+  repo: https://github.com/juanniaoxx-books/Effective-morden-C-Chinese-Version
   # BOOKNAV:START
   booknav:
     - text: 首页
