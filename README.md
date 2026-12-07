@@ -1,78 +1,84 @@
 # Effective C++ 双卷中文译注
 
-Scott Meyers 两本 C++ 经典著作的中文译注站点，使用 MkDocs + Material 构建，可直接发布到 GitHub Pages。
+**Effective C++ & Effective Modern C++**
 
-- **卷一《Effective C++（第 3 版）》**（Addison-Wesley，2005）：55 个条款，9 章；
-- **卷二《Effective Modern C++》**（O'Reilly，2014）：42 个条款，8 章。
+中文译注 · Scott Meyers · Addison-Wesley / O'Reilly · 卷一第 3 版 · 卷二第 1 版
 
-全书共 **97 个条款、17 篇章导语、约 24.7 万字、993 个代码块、267 条术语**。首页采用紧凑的双卷卡片布局，两卷的章目、字数与入口在一屏内可见。
+[书库首页](https://juanniaoxx.github.io/CS-Books-Chinese/) · [开始阅读](https://juanniaoxx.github.io/Effective-morden-C-Chinese-Version/) · [完整目录](https://juanniaoxx.github.io/Effective-morden-C-Chinese-Version/contents/) · [术语表](https://juanniaoxx.github.io/Effective-morden-C-Chinese-Version/glossary/) · [GitHub 源码](https://github.com/juanniaoxx/Effective-morden-C-Chinese-Version)
 
-## 目录结构
+> 97 个条款，两卷合璧：从 C++98 工程经验到 C++11/14 现代实践。
 
-~~~text
-items/                          条款与章导语译文（唯一的内容来源）
-  ec-01.md … ec-55.md           卷一 55 个条款
-  emc-01.md … emc-42.md         卷二 42 个条款
-  ec-ch01.md …                  17 篇章导语
-data/items.tsv                  条款登记表（卷、章、中文标题、英文标题、源文件）
-data/glossary.tsv               两卷共用术语表
-scripts/build_site.py           生成 docs/chapters、目录、术语表、导航与首页统计
-scripts/check_translations.py   译文完整性检查
-scripts/check_links.py          站内链接与锚点检查
-docs/                           MkDocs 源目录
-docs/chapters/                  由 items/ 生成的条款页与章导语页
-docs/assets/                    CSS、JS、字体、favicon
-overrides/                      Material 主题覆写
-book.yml                        卷与章的配置
-mkdocs.yml                      站点配置（nav 由脚本写入标记区间）
-~~~
+## 导读
 
-仓库只保留站点内容与构建脚本：**不包含原书 PDF、PDF 抽取中间文件、构建产物 site/ 与截图**。这些均由 .gitignore 排除或已在整理时删除。
+两本 Scott Meyers 经典合为一站。卷一《Effective C++（第 3 版）》用 55 个条款讲 C++98/03 的程序设计与工程经验：资源管理、构造析构、继承、模板与异常安全。卷二《Effective Modern C++》用 42 个条款讲 C++11/14：类型推导、auto、智能指针、移动语义、完美转发、lambda 与并发 API。
 
-## 本地预览
+每一条都从「你可能会怎么写」出发，给出反例、原因与更好的写法，最后用「要点回顾」收束。既可以按卷通读，也可以把它当作写代码时的检查表。
 
-~~~bash
-python3 -m venv .venv
-.venv/bin/pip install -r requirements.txt
+**适合读者**：已经会写 C++、想写出更规范现代代码的开发者；准备 C++ 面试或做代码评审的人。
 
-.venv/bin/python scripts/build_site.py
-.venv/bin/mkdocs serve          # http://127.0.0.1:8000/
-~~~
+**阅读建议**
 
-只构建静态文件：
+- 先读卷一打底，理解资源管理与接口设计；再读卷二进入 C++11/14。
+- 每条先看「本条要点」，再读正文与代码，最后用「要点回顾」复查。
+- 面试或评审前，直接翻两卷末尾的要点列表做快速复习。
 
-~~~bash
-.venv/bin/python scripts/build_site.py
-.venv/bin/mkdocs build --strict
-~~~
+## 内容概览
 
-构建完成后可打开 site/index.html，或运行 mkdocs serve 预览。
+两书共 97 个条款与 17 篇章导语；前言、索引与附录未收录。
 
-质量检查：
+| 卷 | 主题 | 范围 | 篇数 |
+| --- | --- | --- | --- |
+| 卷一 | Effective C++ | 55 个条款 · 9 章 | 9 |
+| 卷二 | Effective Modern C++ | 42 个条款 · 8 章 | 8 |
 
-~~~bash
-.venv/bin/python scripts/check_translations.py
-.venv/bin/python scripts/build_site.py
-.venv/bin/mkdocs build --strict
-.venv/bin/python scripts/check_links.py
-~~~
+<details>
+<summary>展开完整章目（17 篇）</summary>
 
-## 发布到 GitHub Pages
+以下为 17 篇章导语；97 个条款在站内按卷一、卷二顺序排列。
 
-1. 新建仓库并推送 main；
-2. 修改 mkdocs.yml 的 site_url 与 extra.repo；
-3. 仓库 Settings → Pages → Source 选择 **GitHub Actions**；
-4. 推送后 .github/workflows/deploy.yml 会自动构建并发布。
+**卷一　Effective C++**
 
-## 体例
+- 第 1 章　让自己习惯 C++
+- 第 2 章　构造、析构与赋值运算
+- 第 3 章　资源管理
+- 第 4 章　设计与声明
+- 第 5 章　实现
+- 第 6 章　继承与面向对象设计
+- 第 7 章　模板与泛型编程
+- 第 8 章　定制 new 与 delete
+- 第 9 章　杂项
 
-- 忠实、完整地翻译正文；代码、标识符与标准库名称保留原文，只翻译注释；
-- 原书 Things to Remember 统一为「要点回顾」，用提示块呈现；
-- 条款页含「本条要点」摘要、正文、代码与要点回顾；
-- 原书交叉引用 Item N 写作「条款 N」，Chapter N 写作「第 N 章」；
-- 术语首现「中文（English）」，其后统一中文；全书术语见术语表；
-- 收录范围为两书全部 97 个条款与 17 章导语；前言、索引、附录未收录。
+**卷二　Effective Modern C++**
 
-## 说明
+- 第 1 章　类型推导
+- 第 2 章　auto
+- 第 3 章　转向现代 C++
+- 第 4 章　智能指针
+- 第 5 章　右值引用、移动语义与完美转发
+- 第 6 章　Lambda 表达式
+- 第 7 章　并发 API
+- 第 8 章　微调
 
-译文由 AI 辅助翻译，并按统一体例逐条校订；仅供学习交流，原书版权归 Scott Meyers 与 Addison-Wesley / O'Reilly 所有，请勿用于商业用途。仓库不包含原书 PDF。
+</details>
+
+## 译本特色
+
+- 97 个条款按「卷一 / 卷二」独立成书，各自可单独阅读。
+- 每条含「本条要点」摘要与「要点回顾」，适合通读也适合速查。
+- 993 个代码块可直接复制，标识符与标准库名称保留原文。
+- 术语首次出现写作「中文（English）」，书末[术语表](https://juanniaoxx.github.io/Effective-morden-C-Chinese-Version/glossary/)收录 267 条。
+- 全文可检索，支持浅色/深色模式、字号调节与阅读进度；代码块可一键复制。
+
+## 书库导航
+
+同一书架上的全部书目：
+
+| 分类 | 书目 |
+| --- | --- |
+| 系统与底层 | [操作系统：三个简单部分](https://juanniaoxx.github.io/OSTEP_Chinese/) · [UNIX 环境高级编程](https://juanniaoxx.github.io/APUN-Chinese/) · [Linux/UNIX 系统编程接口](https://juanniaoxx.github.io/Linux-UNIX-/) |
+| C++ 语言与工程 | [C++ Primer 第 5 版](https://juanniaoxx.github.io/C-Primer_Chinese/) · **Effective C++ 双卷中文译注** · [C++ 模板：完整指南](https://juanniaoxx.github.io/Cpp_Templates-Chinese-Version/) · [C++ 并发编程实战](https://juanniaoxx.github.io/C-Concurrency-in-Action-Chinese-Version/) · [STL源码剖析](https://juanniaoxx.github.io/STL-/) |
+| 数据、网络与算法 | [数据库系统概念](https://juanniaoxx.github.io/CMU15445_Book/) · [数据密集型应用系统设计](https://juanniaoxx.github.io/DDIA-Chinese/) · [计算机网络：自顶向下方法](https://juanniaoxx.github.io/ComputerNetwork_Top_to_Down_Chinese/) · [破解编程面试：189 道编程题与解答](https://juanniaoxx.github.io/CTCI-Chinese-Version/) |
+
+## 版权说明
+
+本书译文仅供学习交流。原书版权归 Scott Meyers 与 Addison-Wesley / O'Reilly 所有，请勿用于商业用途。

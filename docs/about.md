@@ -22,4 +22,4 @@ hide:
 
 ## 说明
 
-译文由 AI 辅助翻译，并按统一体例逐条校订；仅供学习交流，原书版权归 Scott Meyers 与 Addison-Wesley / O'Reilly 所有，请勿用于商业用途。
+本书译文按统一体例逐条校订；仅供学习交流，原书版权归 Scott Meyers 与 Addison-Wesley / O'Reilly 所有，请勿用于商业用途。
